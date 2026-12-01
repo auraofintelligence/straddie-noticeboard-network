@@ -34,6 +34,10 @@ Each link below reflects an evidenced family, lineage or direct connection. This
 
 Standalone static-site prototype for a public noticeboard network across Minjerribah / North Stradbroke Island.
 
+## Current implementation and history
+
+This is the earlier design and publisher-catalogue prototype. The newer [Straddie Noticeboard Network Cloudflare site](https://straddie-noticeboard-cloudflare.auraofintelligence.workers.dev/) and its [source repository](https://github.com/auraofintelligence/straddie-noticeboard-cloudflare) are the current public implementation, with a reviewed static feed and separate proposed production workflows. Preserve this repository as source history and a reusable publisher/device scaffold. The newer site does not establish an authorised island-wide emergency service or a live authenticated editorial CMS.
+
 The project tests a simple idea: every publisher keeps their own look and feel, while the shared pipeline stays boring and reliable.
 
 ## Open Locally
